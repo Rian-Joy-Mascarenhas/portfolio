@@ -229,7 +229,7 @@ section[id], footer[id] {
 }
 
 .intro {
-  max-width: 29rem;
+  max-width: 31rem;
   color: var(--muted);
   font-size: clamp(1rem, 1.45vw, 1.22rem);
   line-height: 1.65;
@@ -292,7 +292,7 @@ section[id], footer[id] {
 }
 
 .hero-image img {
-  object-position: 50% 56%;
+  object-position: 50% 80%;
 }
 
 .hero-image::after {
@@ -332,9 +332,38 @@ section[id], footer[id] {
   background-color: var(--leaf);
 }
 
+.featured-image,
+.warehouse-image,
+.campus-image,
+.data-image {
+  background-color: #d6ddc1;
+  background-image: radial-gradient(#8f9a7b 0.65px, transparent 0.65px);
+  background-size: 9px 9px;
+}
+
+.featured-image,
+.warehouse-image,
+.campus-image {
+  display: grid;
+  place-items: center;
+}
+
 .featured-image {
   min-height: 19.5rem;
-  background: #2d4833;
+  padding: clamp(0.85rem, 2vw, 1.5rem);
+}
+
+.featured-image img,
+.warehouse-image img,
+.campus-image img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+  border: 1px solid rgb(32 43 35 / 16%);
+  border-radius: 3px;
+  box-shadow: 0 8px 20px rgb(36 53 34 / 18%);
 }
 
 .featured-copy {
@@ -401,15 +430,12 @@ section[id], footer[id] {
 
 .project-image {
   flex: 0 0 auto;
-  aspect-ratio: 1.68;
+  aspect-ratio: 1.78;
 }
 
-.warehouse-image {
-  background: #684c34;
-}
-
+.warehouse-image,
 .campus-image {
-  background: #482c2e;
+  padding: clamp(0.65rem, 1.4vw, 1rem);
 }
 
 .project-copy {
@@ -442,9 +468,6 @@ section[id], footer[id] {
   justify-content: center;
   gap: 6%;
   overflow: hidden;
-  background-color: #d6ddc1;
-  background-image: radial-gradient(#8f9a7b 0.65px, transparent 0.65px);
-  background-size: 9px 9px;
   color: #34503b;
 }
 
@@ -652,11 +675,11 @@ section[id], footer[id] {
   }
 
   .hero-image {
-    aspect-ratio: 1.45;
+    aspect-ratio: 1.2;
   }
 
   .hero-image img {
-    object-position: 50% 60%;
+    object-position: 50% 84%;
   }
 
   .project-grid {
@@ -677,7 +700,7 @@ section[id], footer[id] {
 
   .featured-image {
     min-height: auto;
-    aspect-ratio: 1.54;
+    aspect-ratio: 1.85;
   }
 
   .about {
