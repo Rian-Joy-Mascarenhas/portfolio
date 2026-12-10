@@ -107,13 +107,19 @@ section[id], footer[id] {
 }
 
 .identity {
-  font-size: 1.75rem;
-  font-weight: 800;
-  letter-spacing: -0.09em;
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
   text-decoration: none;
 }
 
-.identity span,
+.identity img {
+  width: 2.85rem;
+  height: 2.85rem;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
 .hero h1 span {
   color: var(--accent);
 }
@@ -690,6 +696,11 @@ section[id], footer[id] {
 @media (max-width: 39rem) {
   .site-header {
     min-height: 4.35rem;
+  }
+
+  .identity img {
+    width: 2.4rem;
+    height: 2.4rem;
   }
 
   .featured,
